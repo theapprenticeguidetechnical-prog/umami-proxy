@@ -1,0 +1,5 @@
+{
+  "name": "umami-proxy",
+  "version": "1.0.0",
+  "description": "CORS proxy for Umami Cloud API"
+}
